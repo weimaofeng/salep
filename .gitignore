@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/raw/*
+!data/raw/trec_cast/
+!data/raw/trec_cast/**

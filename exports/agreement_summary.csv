@@ -1,0 +1,7 @@
+field,overlap_rows,comparable_rows,raw_agreement,kappa_type,kappa
+tasktype_gold,80,0,,cohen,
+ask_gold,80,0,,cohen,
+learning_complexity_gold,80,0,,quadratic_weighted,
+bloom_level_gold,80,0,,quadratic_weighted,
+support_policy_gold,80,0,,cohen,
+response_depth_gold,80,0,,quadratic_weighted,
